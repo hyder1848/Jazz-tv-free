@@ -892,3 +892,9 @@ https://dknttpxmr0dwf.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJ
 
 #EXTINF:-1 tvg-name="Movie" group-title="FILM",Movie
 http://stream.mcquack.net/258/index.m3u8
+
+#EXTINF:-1 group-title="INDIA",Dangal
+http://103.175.73.12:8080/live/17/17_0.m3u8
+
+
+
