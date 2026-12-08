@@ -896,5 +896,9 @@ http://stream.mcquack.net/258/index.m3u8
 #EXTINF:-1 group-title="INDIA",Dangal
 http://103.175.73.12:8080/live/17/17_0.m3u8
 
-
+#EXTINF:-1 group-title="B4U NETWORK" tvg-name="B4u Music",B4u Music
+#EXTVLCOPT:http-user-agent=VLC
+https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
+#EXTVLCOPT:http-user-agent=VLC
+https://cdn.pishow.tv/ott/live/415/master.m3u8
 
