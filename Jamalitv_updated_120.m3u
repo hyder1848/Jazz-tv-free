@@ -906,3 +906,5 @@ https://cdn.pishow.tv/ott/live/415/master.m3u8
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
 
+#EXTINF:-1 group-title="Music",MTV India
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
