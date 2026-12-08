@@ -902,3 +902,7 @@ https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 #EXTVLCOPT:http-user-agent=VLC
 https://cdn.pishow.tv/ott/live/415/master.m3u8
 
+#EXTINF:-1 group-title="B4U NETWORK" tvg-name="B4U Movies",B4U Movies
+https://cdn.pishow.tv/ott/live/419/master.m3u8
+https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
+
