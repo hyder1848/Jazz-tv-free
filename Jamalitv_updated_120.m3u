@@ -916,5 +916,28 @@ https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 
 
 
+#EXTM3U
+
+#EXTINF:-1 group-title="News",Geo News
+https://live.msnetworks.net/geo-news/master.m3u8
+
+#EXTINF:-1 group-title="Entertainment",Zee Nine
+https://cdn.live247stream.com/zeenine/tv/zeenine/stream1/chunks.m3u8?
+
+#EXTINF:-1 group-title="Entertainment",Amagi
+https://amg00136-wbd-amg00136c41-firetv-us-10116.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Entertainment",FTF
+https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+
+#EXTINF:-1 group-title="Sports",Willow HD
+https://tvsen5.aynaott.com/willowhd/index.m3u8?
+
+#EXTINF:-1 group-title="Sports",Sports 2
+https://tvsen3.aynaott.com/Sports2/mono.m3u8
+
+#EXTINF:-1 group-title="Sports",Sports Channel
+http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass
+
 
 
