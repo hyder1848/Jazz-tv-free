@@ -7,15 +7,12 @@ https://tapmadlive.akamaized.net/tapmadold/awaztv.smil/playlist.m3u8?
 #EXTINF:-1 group-title="PTV" tvg-name="PTV World",PTV WORLD
 https://cdn22lhr.tamashaweb.com:8087/jazzauth/PTVWorld-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTEvOC8yMDI2IDc6MTQ6MjQgQU0maGFzaF92YWx1ZT1Rd1lJd1E5bXdVa01HUUFjMERvRlRRPT0mdmFsaWRtaW51dGVzPTYw
 
-#EXTINF:-1 group-title="CRICKET" tvg-name="Tamasha Cricket",Tamasha Cricket
-https://cdn01fsd-n.tamashaweb.com:8087/jazzauth/ACCMEN-U19-2026-avod-abr/live/U19ACC_M2_AVOD_720p/chunks.m3u8?nimblesessionid=10889283&wmsAuthSign=c2VydmVyX3RpbWU9MTEvOC8yMDI2IDc6MDU6MDggQU0maGFzaF92YWx1ZT1rK3RDUG9KVTlHM0JZcHJrMWhJYkhBPT0mdmFsaWRtaW51dGVzPTYw
 
 #EXTINF:-1,group-title="JAZZ", PTV SPORT ,
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/PTVSports-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvMTcvMjAyNiA1OjMxOjEzIFBNJmhhc2hfdmFsdWU9MXZPbDNGNitJZHJ2OXNiOFFzcUlidz09JnZhbGlkbWludXRlcz02MA%3D%3D
 #EXTINF:-1, group-title="JAZZ", jamali News
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/157-2M/playlist.m3u8
-#EXTINF:-1,group-title="JAZZ",  test79
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/79M/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ", HUM NEWS
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/80M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",  HUM MASALA JAZZ FREE
@@ -32,40 +29,23 @@ https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/85M/playlist.m3u8
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/86M/playlist.m3u8
 #EXTINF:-1,group-title="JAZZ",    CN tv jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/87M/playlist.m3u8
-#EXTINF:-1, Channel 88
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/88M/playlist.m3u8
-#EXTINF:-1,group-title="JAZZ",   Madni tv Jazz jazz free
-https://cdn24lhr.tamashaweb.com:8087/jazzauth/Madni-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvMTcvMjAyNiA0OjU2OjQxIFBNJmhhc2hfdmFsdWU9a093QXRDaEFzU0dHNlN2d0tINE5Odz09JnZhbGlkbWludXRlcz02MA%3D%3D
+
 #EXTINF:-1,group-title="JAZZ",   Madni tv,
 https://cdn12isb.tamashaweb.com:8087/jazzauth/Madni-abr/live/vsat-94M/chunks.m3u8
 #EXTINF:-1, group-title="sport",   Teen sport LIVE 
 https://tapmadlive.akamaized.net:443/tapmadold/tensports.smil/chunklist_w1346140991_b1248000_slENG.m3u8
-#EXTINF:-1,test 100M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/100L/playlist.m3u8
-#EXTINF:-1,Channel 101M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/101L/playlist.m3u8
-#EXTINF:-1,Channel 102M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/102L/playlist.m3u8
-#EXTINF:-1,Channel 103M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/103M/playlist.m3u8
-#EXTINF:-1,Channel 104M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/104M/playlist.m3u8
-#EXTINF:-1,group-title="JAZZ",    PLAY TV jazz free
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/105M/playlist.m3u8
-#EXTINF:-1,Channel 106M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/106M/playlist.m3u8
+
+
 #EXTINF:-1, group-title="JAZZ",   PEGHAM TV jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/107H/playlist.m3u8
-#EXTINF:-1,Channel 108M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/108M/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ",   MUSHRAQ TV jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/109M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   NEO NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/110M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   Capital news jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/111M/playlist.m3u8
-#EXTINF:-1,Channel 112M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/112M/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ",    DUNYA NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/113M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   KHYBER PASHATO jazz free
@@ -118,8 +98,7 @@ https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/135M/playlist.m3u8
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/136M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   GEO NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/137M/playlist.m3u8
-#EXTINF:-1,Channel 138M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/138M/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ",   ROZE TV jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/139M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   365 NEWS jazz free
@@ -156,20 +135,12 @@ https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/154M/playlist.m3u8
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/155M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   See tv jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/156M/playlist.m3u8
-#EXTINF:-1,Channel 157M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/157M/playlist.m3u8
-#EXTINF:-1,Channel 158M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/158M/playlist.m3u8
-#EXTINF:-1,Channel 159M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/159M/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ PASHTO",   Z PASHTO jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/160M/playlist.m3u8
 #EXTINF:-1,group-title="JAZZ",   ABN NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/161M/playlist.m3u8
-#EXTINF:-1,Channel 162M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/162M/playlist.m3u8
-#EXTINF:-1,Channel 163M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/163M/playlist.m3u8
+
 #EXTINF:-1,group-title="JAZZ",   SET ENTERTAINMENT jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/164M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   IN ENTERTAINMENT jazz free
@@ -196,14 +167,12 @@ https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/174M/playlist.m3u8
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/175M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ MOVIE",   Filmax movie jazz free
 https://cdn22lhr.tamashaweb.com:8087/jazzauth/Filmax-abr/live/vsat-filmax-M/chunks.m3u8?nimblesessionid=18166307&wmsAuthSign=c2VydmVyX3RpbWU9NS8xLzIwMjYgOTowODowMCBBTSZoYXNoX3ZhbHVlPWtjRXFLNkE0U2EwV0FWRE8xSjF3bGc9PSZ2YWxpZG1pbnV0ZXM9NjA%3D:8087/jazzauth/Filmax-abr/playlist.m3u8
-#EXTINF:-1, group-title="JAZZ",   JAMALI MOVIE jazz free 03013201848
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/177M/playlist.m3u8
+
 #EXTINF:-1,group-title="JAZZ",   DISCOVERY TV jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/178M/playlist.m3u8
 #EXTINF:-1,group-title="JAZZ",   LAHORE RING NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/179M/playlist.m3u8
-#EXTINF:-1,Channel 180M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/180M/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ",   GNN NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/181M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ SPORTS",   EURO SPORT jazz free
@@ -236,18 +205,7 @@ https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/192M/playlist.m3u8
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/193M/playlist.m3u8
 #EXTINF:-1, group-title="PTV",   PTV BOLAN
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/194M/playlist.m3u8
-#EXTINF:-1,Channel 195M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/195M/playlist.m3u8
-#EXTINF:-1,Channel 196M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/196L/playlist.m3u8
-#EXTINF:-1,Channel 197M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/197L/playlist.m3u8
-#EXTINF:-1,Channel 198M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/198L/playlist.m3u8
-#EXTINF:-1,Channel 199M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/199H/playlist.m3u8
-#EXTINF:-1,Channel 200M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/200L/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ",   MINIMAX jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/157-1M/playlist.m3u8
 #EXTINF:-1,group-title="JAZZ",   KNTV jazz free
