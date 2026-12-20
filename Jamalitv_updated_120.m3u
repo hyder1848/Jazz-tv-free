@@ -161,8 +161,7 @@ https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/171M/playlist.m3u8
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/172M/playlist.m3u8
 #EXTINF:-1,group-title="JAZZ",   SAMA NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/173M/playlist.m3u8
-#EXTINF:-1,Channel 174M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/174M/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ",   METRO NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/175M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ MOVIE",   Filmax movie jazz free
@@ -183,8 +182,7 @@ https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/182M/playlist.m3u8
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/183M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   a1Tv jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/184H/playlist.m3u8
-#EXTINF:-1,Channel 185M
-https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/185M/playlist.m3u8
+
 #EXTINF:-1, group-title="JAZZ",   GTV NEWS jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/186M/playlist.m3u8
 #EXTINF:-1, group-title="JAZZ",   SUN NEWS jazz free
@@ -284,8 +282,7 @@ https://cdn23lhr.tamashaweb.com:8087/jazzauth/Minimax-abr/playlist.m3u8?wmsAuthS
 https://cdn24lhr.tamashaweb.com:8087/jazzauth/BabyTV-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny8yNS8yMDI1IDE6MzE6MTcgUE0maGFzaF92YWx1ZT1Uck1oY3g2MVNBRHVScFJydHBWYlBnPT0mdmFsaWRtaW51dGVzPTEw
 #EXTINF:-1,group-title="JAZZ",   WASEEB TV jazz free
 https://cdn02khi.tamashaweb.com:8087/jazzauth/waseeb-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OS82LzIwMjUgNDowMjoxNCBBTSZoYXNoX3ZhbHVlPVIzaFBsZGl1RE93U1M0c05uYyswQkE9PSZ2YWxpZG1pbnV0ZXM9MTA=
-#EXTINF:-1,group-title="JAZZ",   ARY DIGITAL RAPEAT jazz free
-https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arydigital-abr/live/84M/chunks_dvr_timeshift-200000-200000.m3u8
+
 #EXTINF:-1,group-title="JAZZ",   Tv today News jazz free
 https://cdn24lhr.tamashaweb.com:8087/jazzauth/TvToday-abr/live/Today_News-L/chunks.m3u8
 #EXTINF:-1,group-title="JAZZ",   DISCOVERY tv jazz free
@@ -304,16 +301,14 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/in
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index_2.m3u8
 #EXTINF:-1, group-title="INDIA MUSIC",   ZOOM MUSIC PAID MB
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1,group-title="INDIA MUSIC",    YRF MUSIC PAID MB
-https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/ts-eu-w1-n2/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/cb543d1f726c628d84cb3f64cef048a0f99053fc087a8d6933fb4b926bc10f41f9e5af86a540ff1902cb5d81385e7d505e6cdb60802a58998732b8393279157c8aeaf72285cd0d6dd2d97e3428b17a1853fa1015d1215832ceff5348a42da5750024ed0b455f26c2e85aaa6851c39012f0074df6d1c1716524010a8f2a08b6fb01baef8708079b35feef034c8b2f5594da00968949a481d05c80439871f6169a8cf18ad200ffd9c33af502a207085e236f90cf2cc09e13e58cd82d6ecb2179104a04b4eec7fd1d6ccb16125aa9b292ee31ae5e9cdf7cd93462b856ce18d368b846c07bcf428787d7d9ef69035194c5506834b4e4aef8945f519c558b696d401106fdd7077146b30d9242797af8afba74e4a375f6d67da5cd097d58a0f1a5aabdf8efcea3844bd30ecbd5f59b354b74d96568403c8f9577d225d179e79b5d711c0568a49440dcdd997f3e665d89895a944248e29ba28dd90735c3785b62be358b03454ed93d6078aa19c9cb1d22db745ad36769b50864d419bcaf3abce7faf51637b0e9c240d466fbfa5f81a14cfa3b7c11299bc60173090c71d9e5634d177cc04eeb9a8ad7721b13e5f8c3b1941d68471a1f400386e7a821cfd98e7953419601712e254146d629d96bd60c4c401dc818d2be003bd0557663b5f14d30300bb7c6b59388dfce36d72e80b5bd5348125765b43d0c3e1cb49f835ff43642663831ad00664ab1021a72e29ac7e093e33f9bcf84cbaeaef4d3a380b85445264491eeccb303c30ae00f86/153/640x360_1111080/index.m3u8
+
 #EXTINF:-1,group-title="INDIA NEWS",   AJJ NEWS INDIA JAMALI CABALE
 https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_234p/chunks.m3u8
 #EXTINF:-1,group-title="INDIA NEWS",   TV9 INDIA JAMALI CABLE 
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_360p/chunks.m3u8
-#EXTINF:-1, group-title="ENTERTAINMENT", DANGAK
+#EXTINF:-1, group-title="ENTERTAINMENT", DANGAltv
 https://live-dangal2.akamaized.net/liveabr/pub-iodanga2a26kj2/live_240p/chunks.m3u8
-#EXTINF:-1,group-title="MUSIC",    mh1 india
-https://mumt01.tangotv.in/MHONEDILSE/tracks-v2a1/mono.m3u8
+
 #EXTINF:-1,group-title="TAPMAD SPORTS",    teen sport tapmad tv MB
 https://tapmadlive.akamaized.net:443/tapmadold/tensports.smil/chunklist_w1346140991_b1248000_slENG.m3u8
 #EXTINF:-1,group-title="TAPMAD SINDHI",   DHARTI TV TAPMAD
@@ -330,8 +325,7 @@ https://ptvstream1.nayatel.com:8096/transcoder/ptvglobaltrc_source/playlist.m3u8
 https://live-dangal.akamaized.net:443/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8
 #EXTINF:-1,group-title="MUSIC",   Hindihit 
 http://146.59.253.52:8080/hindihitshd/index.m3u8
-#EXTINF:-1,group-title="PAKSET",    paktv
-https://cdn01isb-n.tamashaweb.com:8087/jazzauth/FIH-WC2026-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8xNC8yMDI2IDc6MjE6NDAgUE0maGFzaF92YWx1ZT1weTFPTSt6aVh5bzN3Q0FOVEtnSkhRPT0mdmFsaWRtaW51dGVzPTYw
+
 #EXTINF:-1,group-title="PAKSET",   MSport
 https://cdn.rabta.stream/M-Sports/index.m3u8
 #EXTINF:-1, group-title="MOVIE",   joo Music
@@ -340,12 +334,9 @@ https://livecdn.live247stream.com/joomusic/tv/joomusic/stream/chunks.m3u8
 https://cdn.rabta.stream/M-News/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1,group-title="PAKSET",   sahar urdutv pakset
 https://nl2-cdn.sepehrtv.org/securelive3/saharurdusd/324p.m3u8?s=kbVDorvsurpsKfk4AF1feg&t=1786995689
-#EXTINF:-1,group-title="PAKSET",   bstv pAKSET
-https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8
 #EXTINF:-1,group-title="ENGLISH MOVIE",   ifilm english
 https://live.presstv.co.uk/hls/ifilmen.m3u8
-#EXTINF:-1,group-title="SPORTS",   A Sports HD
-https://playztv-apps.pages.dev/asports/index.m3u8
+
 #EXTINF:-1,group-title="IRAN NEWS",   Iran News
 https://dev-live.livetvstream.co.uk/LS-63503-4/chunklist_b1196000.m3u8
 #EXTINF:-1, group-title="fashion",  FASHION TV
@@ -372,12 +363,10 @@ https://xlbor37ydvaj-hls-live.wmncdn.net/firstindianewstv1/live.stream/index.m3u
 https://mcncdndigital.com/balleballetv/index.m3u8
 #EXTINF:-1 group-title="India Music",Epic Music
 https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
-#EXTINF:-1 tvg-id="BSFilm.pk" tvg-name="BS Film" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3953-640x360-FFFFFF.jpg" group-title="general",BS Film
-https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8
+
 #EXTINF:-1 group-title="B4U NETWORK",B4U Kadak
 https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8
-#EXTINF:-1 group-title="B4U NETWORK",B4U Movies
-https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
+
 #EXTINF:-1 group-title="B4U NETWORK",B4U MUSIC 
 https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
 #EXTINF:-1 group-title="Music",9XM
@@ -800,8 +789,6 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/in
 #EXTINF:-1 group-title="DD FREE DISH TV",DD Urdu
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
 
-#EXTINF:-1 group-title="DD FREE DISH TV", FOOD FOOD TV
-https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8Ar
 #EXTINF:-1 group-title="DD FREE DISH TV",DD HARYANA
 https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8
 
@@ -811,8 +798,6 @@ https://prasarbharti-nn.vidgyor.com/nntv/nnpunj/index.m3u8
 #EXTINF:-1 group-title="DD FREE DISH TV",World Punjabi TV
 https://stream.ottlive.co.in/worldpunjabitv/index.m3u8
 
-#EXTINF:-1 group-title="DD FREE DISH TV",B4U Kadak
-https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
 
 #EXTINF:-1 group-title="DD FREE DISH TV",Aaj Ki Khabar
 https://stream.ottlive.co.in/aajkikhabar/index.m3u8
@@ -824,9 +809,6 @@ https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/0fb3790a-b5ad-4da8-bce8-2e7af21f7252/76674cc0a4d0a9ec460b2446183596bc/0.m3u8?ads.network_name=yupptv
 
 
-#EXTINF:-1 group-title="TAPMAD SINDHI",TIME NEWS FHD
-https://live1.ssmmcdn.cloud:2096/TIMENEWSFHD/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 group-title="TAMASHA",Kashish TV HD
 https://cdn5.mjunoon.tv:8087/web/Kashish-150/live/150M/chunks.m3u8
 
@@ -834,16 +816,8 @@ https://cdn5.mjunoon.tv:8087/web/Kashish-150/live/150M/chunks.m3u8
 #EXTINF:-1 group-title="Sony Entertainment",SONY HD
 http://38.96.178.205/SONYHD/index.m3u8
 
-#EXTINF:-1 group-title="MUSIC",JAMALI Cable TV,
-http://www.youtube.com/live/gCNeDWCI0vo?si=rqxZdKzaP9WxzbaR
 #EXTINF:-1 group-title="INDIA NEWS",Zee News
 https://dt3lrqnyx3dks.cloudfront.net/index.m3u8
-
-#EXTINF:-1 group-title="INDIA NEWS",ZEEUP
-https://dknttpxmr0dwf.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTQ0MDg3MDd9.q_nPTQMSDdpOBltSXKbQabWeD6HFn5HZgDo4u9WRGjA
-
-#EXTINF:-1 tvg-name="Movie" group-title="FILM",Movie
-http://stream.mcquack.net/258/index.m3u8
 
 #EXTINF:-1 group-title="INDIA",Dangal
 http://103.175.73.12:8080/live/17/17_0.m3u8
@@ -860,9 +834,6 @@ https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
 
 #EXTINF:-1 group-title="Music",MTV India
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports",XFC TV
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
 
 #EXTINF:-1 group-title="B4U NETWORK",Boogle Bollywood
 https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -886,14 +857,6 @@ https://amg00136-wbd-amg00136c41-firetv-us-10116.playouts.now.amagi.tv/playlist.
 #EXTINF:-1 group-title="Entertainment",FTF
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 
-#EXTINF:-1 group-title="Sports",Willow HD
-https://tvsen5.aynaott.com/willowhd/index.m3u8?
-
-#EXTINF:-1 group-title="Sports",Sports 2
-https://tvsen3.aynaott.com/Sports2/mono.m3u8
-
-#EXTINF:-1 group-title="Sports",Sports Channel
-http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass
 
 
 
