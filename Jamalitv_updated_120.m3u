@@ -681,7 +681,7 @@ https://s2.ideationtec.live/City_42/City_42.m3u8
 #EXTINF:-1 tvg-name="Madni tv" group-title="Zong TV",madni tv
 https://s1.ideationtec.live/Madani_TV/Madani_TV.m3u8
 
-#EXTINF:-1 group-title="INDIA DD NETWORK",DD URDU
+#EXTINF:-1 group-title="india",DD URDU
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
 
 #EXTM3U
@@ -814,7 +814,7 @@ https://cdn5.mjunoon.tv:8087/web/Kashish-150/live/150M/chunks.m3u8
 #EXTINF:-1 group-title="india",SONY HD
 http://38.96.178.205/SONYHD/index.m3u8
 
-#EXTINF:-1 group-title="INDIA NEWS",Zee News
+#EXTINF:-1 group-title="india",Zee News
 https://dt3lrqnyx3dks.cloudfront.net/index.m3u8
 
 #EXTINF:-1 group-title="INDIA",Dangal
@@ -826,7 +826,7 @@ https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 #EXTVLCOPT:http-user-agent=VLC
 https://cdn.pishow.tv/ott/live/415/master.m3u8
 
-#EXTINF:-1 group-title="india" tvg-name="B4U Movies",B4U Movies
+#EXTINF:-1 group-title="india" tvg-name="india",B4U Movies
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
 
