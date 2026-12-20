@@ -816,14 +816,11 @@ http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 group-title="india",Zee News
 https://dt3lrqnyx3dks.cloudfront.net/index.m3u8
 
-#EXTINF:-1 group-title="INDIA",Dangal
+#EXTINF:-1 group-title="india",Dangal
 http://103.175.73.12:8080/live/17/17_0.m3u8
 
-#EXTINF:-1 group-title="india" tvg-name="B4u Music",B4u Music
-#EXTVLCOPT:http-user-agent=VLC
+#EXTINF:-1 group-title="india",B4U Music
 https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
-#EXTVLCOPT:http-user-agent=VLC
-https://cdn.pishow.tv/ott/live/415/master.m3u8
 
 #EXTINF:-1 group-title="india",MTV India
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
