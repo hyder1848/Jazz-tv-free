@@ -858,6 +858,7 @@ https://amg00136-wbd-amg00136c41-firetv-us-10116.playouts.now.amagi.tv/playlist.
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 #EXTINF:-1 group-title="SPORT",Geo Super
 http://175.107.244.52:4456/play/a06z/index.m3u8
-
+#EXTINF:-1 group-title="ENTERTAINMENT",Hey TV
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/HeyTv-AVOD-abr/live/heyTV-H/chunks.m3u8
 
 
