@@ -697,19 +697,19 @@ https://cdn23lhr.tamashaweb.com:8087/jazzauth/humTV-abr/playlist.m3u8?wmsAuthSig
 https://cdn24lhr.tamashaweb.com:8087/jazzauth/Inplus-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjMwOjU5IEFNJmhhc2hfdmFsdWU9STI3UXZwL0RoMmZyMXZWV1NOKzU0Zz09JnZhbGlkbWludXRlcz02MA%3D%3D
 #EXTINF:-1 group-title="ENTERTAINMENT",ARY ZINDAGI
 https://cdn22lhr.tamashaweb.com:8087/jazzauth/ARYzindagi-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjMxOjM1IEFNJmhhc2hfdmFsdWU9bWdlZE52UzNtZUtVOVlNdk5nb0hWZz09JnZhbGlkbWludXRlcz02MA%3D%3D
-#EXTINF:-1 tvg-name="Hum Sitaray" group-title="Entertainment",Hum Sitaray
+#EXTINF:-1 tvg-name="Hum Sitaray" group-title="ENTERTAINMENT",Hum Sitaray
 https://cdn21lhr.tamashaweb.com:8087/jazzauth/HumSitaray-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjMyOjM2IEFNJmhhc2hfdmFsdWU9eHZrMUJVRk55SVZKZ0U4bTVBVnJxZz09JnZhbGlkbWludXRlcz02MA%3D%3D
-#EXTINF:-1 group-title="Entertainment",Set Entertainment
+#EXTINF:-1 group-title="ENTERTAINMENT",Set Entertainment
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/SetEntertainment-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjMzOjIyIEFNJmhhc2hfdmFsdWU9aG1CdDloUXpaL2Uvb3B3ek44VW1qdz09JnZhbGlkbWludGVzPTA9MA%3D%3D
-#EXTINF:-1 group-title="Entertainment",TV One
+#EXTINF:-1 group-title="ENTERTAINMENT",TV One
 https://cdn05khi.tamashaweb.com:8087/jazzauth/TVOne-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjMzOjU4IEFNJmhhc2hfdmFsdWU9d2V6Q0wxM05sSjZ1NVFSRFZXYjV1UT09JnZhbGlkbWludXRlcz02MA%3D%3D
-#EXTINF:-1 group-title="Entertainment",AAN TV
+#EXTINF:-1 group-title="ENTERTAINMENT",AAN TV
 https://cdn10lhr.tamashaweb.com:8087/jazzauth/AAN-TV-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjM0OjUxIEFNJmhhc2hfdmFsdWU9UWptVGtReFpGQXpJTkYybHNhTXFxZz09JnZhbGlkbWludXRlcz02MA%3D%3D
-#EXTINF:-1 group-title="Entertainment",Sab TV
+#EXTINF:-1 group-title="ENTERTAINMENT",Sab TV
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/SabTV-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjM2OjA0IEFNJmhhc2hfdmFsdWU9eXlVUG9TWVQxcGZlelNNYlVmcTJLUT09JnZhbGlkbWludXRlcz02MA%3D%3D
-#EXTINF:-1 group-title="Entertainment",A Plus
+#EXTINF:-1 group-title="ENTERTAINMENT",A Plus
 https://cdn24lhr.tamashaweb.com:8087/jazzauth/Aplus-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjM2OjUyIEFNJmhhc2hfdmFsdWU9SWNpMzF3Zk5ENm9EQUFCOENJeVExZz09JnZhbGlkbWludXRlcz02MA%3D%3D
-#EXTINF:-1 group-title="Entertainment",PTV Bolan
+#EXTINF:-1 group-title="ENTERTAINMENT",PTV Bolan
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/PTVBolan-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjM3OjMxIEFNJmhhc2hfdmFsdWU9L1ExUDQ4NENRbEpKYzhoeVZhektKdz09JnZhbGlkbWludXRlcz02MA%3D%3D
 #EXTINF:-1 group-title="MUSIC",Jalwa
 https://cdn24lhr.tamashaweb.com:8087/jazzauth/jalwa-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjM4OjMzIEFNJmhhc2hfdmFsdWU9cXJyWk85YVBvUk9ZbDlEUUJWNE9hQT09JnZhbGlkbWludXRlcz02MA%3D%3D
