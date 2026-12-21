@@ -671,7 +671,7 @@ https://cdn22lhr.tamashaweb.com:8087/jazzauth/PTVNews-abr/playlist.m3u8?wmsAuthS
 https://cdn24lhr.tamashaweb.com:8087/jazzauth/samaaTV-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjE3OjQyIEFNJmhhc2hfdmFsdWU9WWlTU2pyODNDWWRqcXh0eTh2RXE4UT09JnZhbGlkbWludXRlcz02MA%3D%3D
 #EXTINF:-1 group-title="NEWS",TIME NEWS
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/TimeNews-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjE4OjM2IEFNJmhhc2hfdmFsdWU9SGlLMnl2RkR6L0Z4bWVUalJqa2FWQT09JnZhbGlkbWludXRlcz02MA%3D%3D
-#EXTINF:-1 group-title="NEWS" tvg-name="SINDH TV",SINDH TV
+#EXTINF:-1 group-title="SINDHI" tvg-name="SINDH TV",SINDH TV
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/sindhTV-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjIwOjIyIEFNJmhhc2hfdmFsdWU9NEN2ais0blJaaWdOb0Q1eU9ONUxpdz09JnZhbGlkbWludXRlcz02MA%3D%3D
 #EXTINF:-1 group-title="NEWS",KTN NEWS
 https://cdn21lhr.tamashaweb.com:8087/jazzauth/ktnNews-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjIyOjEzIEFNJmhhc2hfdmFsdWU9K0s3akxDeTNjdzJPbUYwL3lEdld5UT09JnZhbGlkbWludXRlcz02MA%3D%3D
@@ -717,6 +717,15 @@ https://cdn24lhr.tamashaweb.com:8087/jazzauth/jalwa-abr/playlist.m3u8?wmsAuthSig
 https://cdn22lhr.tamashaweb.com:8087/jazzauth/8xm-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjQwOjE2IEFNJmhhc2hfdmFsdWU9MXZkeTR1c2RsbVB2VGFINkJBcUZmQT09JnZhbGlkbWludXRlcz02MA%3D%3D
 #EXTINF:-1 group-title="MUSIC",Kashish TV
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/KashishTV-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjQyOjMwIEFNJmhhc2hfdmFsdWU9aktock8yeFk2UUtjb2hoaElqMVlsdz09JnZhbGlkbWludXRlcz02MA%3D%3D
+#EXTINF:-1 group-title="NEWS",Sindh News
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/SindhNews-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjQ2OjAwIEFNJmhhc2hfdmFsdWU9N0Vncm5BVkgvVjBOTVYrYXpDYnBCQT09JnZhbGlkbWludXRlcz02MA%3D%3D
+#EXTINF:-1 group-title="SINDHI",KTN Entertainment
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/ktnEntertainment-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjQ4OjUyIEFNJmhhc2hfdmFsdWU9NUw2c0VNdEo3MnRPaHo0dGZRQ2E1dz09JnZhbGlkbWludXRlcz02MA%3D%3D
+#EXTINF:-1 group-title="SINDHI",Mehran TV
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/MehranTV-abr/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiA1OjUwOjA4IEFNJmhhc2hfdmFsdWU9ZlhkZktqbWppRHJ1UnhSeGhac2plZz09JnZhbGlkbWludXRlcz02MA%3D%3D
+
+
+
 
 
 
