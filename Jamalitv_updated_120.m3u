@@ -725,6 +725,19 @@ https://cdn24lhr.tamashaweb.com:8087/jazzauth/MehranTV-abr/playlist.m3u8?wmsAuth
 https://jk3lz82elw79-hls-live.5centscdn.com/GSID/5e6a5dfa12ce5f23b05765d2307e86c3.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="PTV Home" group-title="PTV",PTV Home
 https://ptvstream1.nayatel.com:8096/transcoder/ptvhometrc_source/playlist.m3u8
+#EXTINF:-1 tvg-name="PTV News" group-title="PTV",PTV News
+https://ptvstream1.nayatel.com:8096/transcoder/ptvnewstrc_source/playlist.m3u8
+
+
+
+
+
+
+
+
+
+
+
 
 
 
