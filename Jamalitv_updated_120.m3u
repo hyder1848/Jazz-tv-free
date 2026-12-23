@@ -729,7 +729,7 @@ https://ptvstream1.nayatel.com:8096/transcoder/ptvhometrc_source/playlist.m3u8
 https://ptvstream1.nayatel.com:8096/transcoder/ptvnewstrc_source/playlist.m3u8
 #EXTINF:-1 tvg-name="LAHORE News" group-title="NEWS",Dunya News
 https://vcdn.dunyanews.tv/lahorelive/_definst_/ngrp:lnews_1_all/playlist.m3u8
-#EXTINF:-1 group-title="Islamic",Madani Channel
+#EXTINF:-1 group-title="PTV",Madani Channel
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
 
 
