@@ -28,7 +28,6 @@ https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/87M/playlist.m3u8
 https://cdn12isb.tamashaweb.com:8087/jazzauth/Madni-abr/live/vsat-94M/chunks.m3u8
 #EXTINF:-1, group-title="tapmad",   Teen sport LIVE 
 https://tapmadlive.akamaized.net:443/tapmadold/tensports.smil/chunklist_w1346140991_b1248000_slENG.m3u8
-
 #EXTINF:-1, group-title="jazz",   PEGHAM TV jazz free
 https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/107H/playlist.m3u8
 #EXTINF:-1, group-title="jazz",   MUSHRAQ TV jazz free
@@ -731,7 +730,6 @@ https://ptvstream1.nayatel.com:8096/transcoder/ptvnewstrc_source/playlist.m3u8
 https://vcdn.dunyanews.tv/lahorelive/_definst_/ngrp:lnews_1_all/playlist.m3u8
 #EXTINF:-1 group-title="PTV",Madani Channel
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
-#EXTM3U
 #EXTINF:-1 group-title="Zong TV",AAJ Entertainment,
 https://s2.ideationtec.live/AAJ_Entertainment/AAJ_Entertainment.m3u8
 #EXTINF:-1 group-title="Zong TV",A Plus,
@@ -756,23 +754,16 @@ https://s5.ideationtec.live/Neo_News/Neo_News.m3u8
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-name="Sport 5 Gold",Sport 5 Gold
 https://n-121-6.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8?bitrate=4928000&audioId=1&videoId=0
-
-
 #EXTINF:-1 group-title="International",Falak
 https://falak.rst.ae/index.m3u8
-
 #EXTINF:-1 group-title="International",epic crime 
 https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
-
 #EXTINF:-1 group-title="International",InWild
 https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
-
 #EXTINF:-1 group-title="International",Wild Earth
 https://dqga3jatxofgx.cloudfront.net/WildEarth360.m3u8
 
-#EXTM3U x-tvg-url="https://epg.free-epg.de/epg.xml"
-#EXTINF:-1 tvg-id="PTVHome.pk" tvg-name="PTV Home" group-title="Pakistan",PTV Home
-https://ptvstream1.nayatel.com:8096/transcoder/ptvhometrc_source/playlist.m3u8
+
 
 
 
