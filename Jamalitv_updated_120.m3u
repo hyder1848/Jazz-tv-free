@@ -732,40 +732,28 @@ https://vcdn.dunyanews.tv/lahorelive/_definst_/ngrp:lnews_1_all/playlist.m3u8
 #EXTINF:-1 group-title="PTV",Madani Channel
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
 #EXTM3U
-
-#EXTINF:-1 group-title="Zong TV",AAJ Entertainment
+#EXTINF:-1 group-title="Zong TV",AAJ Entertainment,
 https://s2.ideationtec.live/AAJ_Entertainment/AAJ_Entertainment.m3u8
-
-#EXTINF:-1 group-title="Zong TV",A Plus
+#EXTINF:-1 group-title="Zong TV",A Plus,
 https://s3.ideationtec.live/A_Plus/A_Plus.m3u8
-
-#EXTINF:-1 group-title="Zong TV",BOL Entertainment HD
+#EXTINF:-1 group-title="Zong TV",BOL Entertainment HD,
 https://s2.ideationtec.live/BOL_Entertainment_HD/BOL_Entertainment_HD.m3u8
-
-#EXTINF:-1 group-title="Zong TV",LTN Family HD
+#EXTINF:-1 group-title="Zong TV",LTN Family HD,
 https://s3.ideationtec.live/LTN_Family_HD/LTN_Family_HD.m3u8
-
-#EXTINF:-1 group-title="Zong TV",Discover Pakistan
+#EXTINF:-1 group-title="Zong TV",Discover Pakistan,
 https://s3.ideationtec.live/Discover_Pakistan/Discover_Pakistan.m3u8
-
-#EXTINF:-1 group-title="Zong TV",B Discovery Turbo
+#EXTINF:-1 group-title="Zong TV",B Discovery Turbo,
 https://s5.ideationtec.live/B_Discovery_Turbo/B_Discovery_Turbo.m3u8
-
-#EXTINF:-1 group-title="Zong TV",B Travel Channel
+#EXTINF:-1 group-title="Zong TV",B Travel Channel,
 https://s4.ideationtec.live/B_Travel_Channel/B_Travel_Channel.m3u8
-
-#EXTINF:-1 group-title="Zong TV",B BBC Brit
+#EXTINF:-1 group-title="Zong TV",B BBC Brit,
 https://s3.ideationtec.live/B_BBC_Brit/B_BBC_Brit.m3u8
-
-#EXTINF:-1 group-title="Zong TV",PNN
+#EXTINF:-1 group-title="Zong TV",PNN,
 https://s2.ideationtec.live/Pnn/Pnn.m3u8
-
-#EXTINF:-1 group-title="Zong TV",MiniMax
+#EXTINF:-1 group-title="Zong TV",MiniMax,
 https://s2.ideationtec.live/MiniMax/MiniMax.m3u8
-
-#EXTINF:-1 group-title="Zong TV",Neo News
+#EXTINF:-1 group-title="Zong TV",Neo News,
 https://s5.ideationtec.live/Neo_News/Neo_News.m3u8
-
 #EXTINF:-1 group-title="Zong TV",Filmax
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
 
