@@ -746,15 +746,13 @@ https://s3.ideationtec.live/Discover_Pakistan/Discover_Pakistan.m3u8
 https://s5.ideationtec.live/B_Discovery_Turbo/B_Discovery_Turbo.m3u8
 #EXTINF:-1 group-title="Zong TV",B Travel Channel,
 https://s4.ideationtec.live/B_Travel_Channel/B_Travel_Channel.m3u8
-#EXTINF:-1 group-title="Zong TV",B BBC Brit,
-https://s3.ideationtec.live/B_BBC_Brit/B_BBC_Brit.m3u8
 #EXTINF:-1 group-title="Zong TV",PNN,
 https://s2.ideationtec.live/Pnn/Pnn.m3u8
 #EXTINF:-1 group-title="Zong TV",MiniMax,
 https://s2.ideationtec.live/MiniMax/MiniMax.m3u8
 #EXTINF:-1 group-title="Zong TV",Neo News,
 https://s5.ideationtec.live/Neo_News/Neo_News.m3u8
-#EXTINF:-1 group-title="Zong TV",Filmax
+#EXTINF:-1 group-title="Zong TV",Filmax,
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
 
 
