@@ -770,7 +770,7 @@ https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg008
 #EXTINF:-1 group-title="International",Wild Earth
 https://dqga3jatxofgx.cloudfront.net/WildEarth360.m3u8
 
-#EXTINF:-1 tvg-id="PTVHome.pk" tvg-name="PTV Home" group-title="PTV",PTV Home
+#EXTINF:-1 tvg-id="PTVHome.pk" tvg-name="PTV Home" group-title="Pakistan",PTV Home
 https://ptvstream1.nayatel.com:8096/transcoder/ptvhometrc_source/playlist.m3u8
 
 
