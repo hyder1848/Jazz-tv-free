@@ -764,8 +764,8 @@ https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg008
 https://dqga3jatxofgx.cloudfront.net/WildEarth360.m3u8
 
 #EXTINF:-1 tvg-name="92 News" group-title="Pakistan",92 News
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:live-caching=2000
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:live-caching=1000
 https://tapmadlive.akamaized.net/tapmadold/92news.smil/playlist.m3u8
 
 
