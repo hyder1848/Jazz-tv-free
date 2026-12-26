@@ -762,11 +762,11 @@ https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg00861-terninternation-inwild-samsungau/playlist.m3u8
 #EXTINF:-1 group-title="International",Wild Earth
 https://dqga3jatxofgx.cloudfront.net/WildEarth360.m3u8
-#EXTINF:-1 tvg-name="92 News" group-title="pak" timeshift="0",92 News
-#EXTVLCOPT:network-caching=3000
+
+#EXTINF:-1 tvg-name="92 News" group-title="Pakistan",92 News
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:live-caching=2000
 https://tapmadlive.akamaized.net/tapmadold/92news.smil/playlist.m3u8
-
-
 
 
 
