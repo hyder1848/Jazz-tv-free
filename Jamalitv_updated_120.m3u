@@ -499,7 +499,137 @@ https://amg00861-terninternation-inwild-samsungau-3qrga.amagi.tv/playlist/amg008
 #EXTINF:-1 group-title="International",Wild Earth
 https://dqga3jatxofgx.cloudfront.net/WildEarth360.m3u8
 
-
+#EXTM3U
+#EXTINF:-1 group-title="Live TV",ARY News
+https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/playlist_dvr_timeshift-0-3600.m3u8
+#EXTINF:-1 group-title="Live TV",Sun News
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/SUN-NEWS-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",TV Today
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/TvToday-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",PTV News
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/PTVNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",PTV Home
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/PTVHome-abr/live/vsat-Ptv-Home-M/chunks.m3u8
+#EXTINF:-1 group-title="Live TV",PTV World
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/PTVWorld-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Eurosport
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/Eurosport-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Discovery HD
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/DiscoveryHD-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",HUM TV
+https://cdn05khi.tamashaweb.com:8087/jazzauth/humTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Inplus
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/Inplus-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",HUM Masala
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/hummasala-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Aaj News
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/AajNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Al Jazeera
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/AL-Jazeera-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",ARY Zindagi
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/ARYzindagi-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Express Entertainment
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/ExpressEntertainment-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",HUM Sitaray
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/HumSitaray-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",CNN
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/Livecnn-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Neo News
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/NeoNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",SET Entertainment
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/SetEntertainment-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",AAN TV
+https://cdn10lhr.tamashaweb.com:8087/jazzauth/AAN-TV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Suno News
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/Suno_News-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",GTV News
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/GTVNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Sab TV
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/SabTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",ABN News
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/ABNnews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Filmax
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/Filmax-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Kashish TV
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/KashishTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",PTV Bolan
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/PTVBolan-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Sindh TV
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/sindhTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",City 21
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/city21-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Baby TV
+https://cdn05khi.tamashaweb.com:8087/jazzauth/BabyTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",365 News
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/365News-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Aur Life
+https://cdn05khi.tamashaweb.com:8087/jazzauth/AurLife-abr/live/vsat-365TV-M/chunks.m3u8
+#EXTINF:-1 group-title="Live TV",LTN Family
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/LTNFamily-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",KTN News
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/ktnNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",24 News
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/24News-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Sach TV
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/SachTV/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Discovery Pakistan
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/DiscoveryPakistan-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Roz News
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/RozNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Aaj Entertainment
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/AajEntertainment-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",AVT Khyber
+https://cdn05khi.tamashaweb.com:8087/jazzauth/AVTkhyberTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Animal Planet
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/AnimalPlanet-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Lahore Rung
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/LahoreRung-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Mehran TV
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/MehranTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Public TV
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/PublicTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",A1 TV
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/A1TV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Channel 5
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/Channel5-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",City 42
+https://cdn05khi.tamashaweb.com:8087/jazzauth/city42(vnw)-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Metro 1 News
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/Metro1News-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Sindh News
+https://cdn22lhr.tamashaweb.com:8087/jazzauth/SindhNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Time News
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/TimeNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Rohi TV
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/RohiTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Khyber News
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/KhyberNews-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",8XM
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/8xm-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Play
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/play-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",City 41 News
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/city41News-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Mashriq TV
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/mashriqtv-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Kohinoor TV
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/KohinoorTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",KTN Entertainment
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/ktnEntertainment-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Abb Takk
+https://cdn05khi.tamashaweb.com:8087/jazzauth/abbtak-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Jalwa
+https://cdn05khi.tamashaweb.com:8087/jazzauth/jalwa-abr/live/vsat-81M/chunks.m3u8
+#EXTINF:-1 group-title="Live TV",See TV
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/seeTV-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Champion TV
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/championtv-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",Pashto 1
+https://cdn05khi.tamashaweb.com:8087/jazzauth/Pashto1-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",PNN
+https://cdn21lhr.tamashaweb.com:8087/jazzauth/PNN-abr/playlist.m3u8
+#EXTINF:-1 group-title="Live TV",A Plus
+https://cdn24lhr.tamashaweb.com:8087/jazzauth/Aplus-abr/playlist.m3u8
 
 
 
