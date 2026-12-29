@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Dharti TV" group-title="TAPMAD",Dharti TV
+https://tapmadlive.akamaized.net/tapmadold/dhartitv.smil/playlist.m3u8
 #EXTINF:-1 group-title="TAPMAD",Awaz TV
 https://tapmadlive.akamaized.net/tapmadold/awaztv.smil/playlist.m3u8?
 #EXTINF:-1,group-title="india",   PTC MUSIC PAID MB
